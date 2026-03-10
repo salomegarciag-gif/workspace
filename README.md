@@ -1,0 +1,1 @@
+Soy estudiante del grado 11-2, Naci en medellin antioquia, me apasiona mucho la musica, el canto y soy una persona pasiva, me encanta viajar en especial al mar, me gusta compartir tiempo con mi gato y dormir
